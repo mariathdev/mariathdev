@@ -51,22 +51,24 @@ As duas demos abrem sem cadastro, com dados fictícios. Recarregue a página par
 
 Para a HCLEAN, desenvolvi o site e a geração de propostas em PDF. Um detalhe importante foi tratar os produtos sem preço definido. Quando um pedido inclui um item sob medida, a equipe precisa revisá-lo antes de fechar o valor.
 
-| [Explorar o catálogo](https://mariathdev.github.io/HClean-Portfolio/) | [Simular uma proposta](https://mariathdev.github.io/HClean-Portfolio/proposta.html) |
+| [Explorar o catálogo](https://hclean.waguri.dev/) | [Simular uma proposta](https://hclean.waguri.dev/proposta) |
 | :--- | :--- |
-| [![Página inicial da HCLEAN](docs/images/hclean.webp)](https://mariathdev.github.io/HClean-Portfolio/) | [![Proposta com itens e valores de demonstração](docs/images/proposta.png)](https://mariathdev.github.io/HClean-Portfolio/proposta.html) |
+| [![Página inicial da HCLEAN](docs/images/hclean.webp)](https://hclean.waguri.dev/) | [![Proposta com itens e valores de demonstração](docs/images/proposta.png)](https://hclean.waguri.dev/proposta) |
 
 [Ver o código do simulador](https://github.com/mariathdev/HClean-Portfolio) · O exemplo usa produtos e preços fictícios.
 
 ### Outros sites que desenvolvi
 
-[![Página inicial do catálogo da Lanchas Coral](docs/images/coral.webp)](https://mariathdev.github.io/LanchasCoral-Portfolio/)
+Escolha um dos tours para ver as telas no computador e no celular. As demonstrações não enviam pedidos nem agendamentos.
 
-Na [Lanchas Coral](https://mariathdev.github.io/LanchasCoral-Portfolio/), o desafio era facilitar a escolha entre lanchas de tamanho parecido. Coloquei as fichas lado a lado, inclusive no celular. [Ver o projeto no GitHub](https://github.com/mariathdev/LanchasCoral-Portfolio)
+[![Página inicial do catálogo da Lanchas Coral](docs/images/coral.webp)](https://coral.waguri.dev/)
 
-- [O Mariath Quiro](https://mariathdev.github.io/OMariathQuiro-Portfolio/) · Da escolha do tratamento ao agendamento da consulta.
-- [Follow Leadz](https://mariathdev.github.io/FollowLeadz-Portfolio/) · Da apresentação dos serviços ao agendamento de uma consultoria.
-- [Bistrô Ancestral](https://github.com/mariathdev/BistroAncestral) · Do cardápio à reserva de uma mesa.
-- [FAZ Environmental](https://mariathdev.github.io/FazEnvironmental-Portfolio/) · Da escolha do treinamento ao pedido de proposta.
+Na [Lanchas Coral](https://coral.waguri.dev/), o desafio era facilitar a escolha entre lanchas de tamanho parecido. Coloquei as fichas lado a lado, inclusive no celular. [Ver o projeto no GitHub](https://github.com/mariathdev/LanchasCoral-Portfolio)
+
+- [O Mariath Quiro](https://quiro.waguri.dev/) · Da escolha do tratamento ao agendamento da consulta.
+- [Follow Leadz](https://followleadz.waguri.dev/) · Da apresentação dos serviços ao agendamento de uma consultoria.
+- [Bistrô Ancestral](https://bistro.waguri.dev/) · Uma visita à cozinha e ao cardápio da casa.
+- [FAZ Environmental](https://faz.waguri.dev/) · Da escolha do treinamento ao pedido de proposta.
 
 ### Produtos da Waguri
 
