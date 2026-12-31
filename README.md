@@ -10,12 +10,14 @@
   <a href="https://waguri.dev/">waguri.dev</a> ·
   <a href="#projetos">Projetos</a> ·
   <a href="#ferramentas">Ferramentas</a> ·
-  <a href="mailto:contato@waguri.dev">Contato</a>
+  <a href="#contato">Contato</a>
 </p>
 
-Sou o Matheus. Na Waguri, trabalho como desenvolvedor full stack, do desenho das telas ao deploy.
+Sou o Matheus, desenvolvedor full stack e fundador da [Waguri](https://waguri.dev/).
 
-Gosto de tirar tarefas repetitivas da fila de TI. Fiz o [Waguri Access](https://github.com/mariathdev/WaguriAccess) para que cada pessoa possa trocar a própria senha da rede e o [Waguri Signature](https://github.com/mariathdev/WaguriSignature) para que quem acabou de entrar na equipe já saia com a assinatura de e-mail pronta.
+Também trabalho como freelancer. Crio **sites corporativos** e **sistemas sob medida**. Posso cuidar do projeto inteiro, do desenho das primeiras telas à publicação, ou entrar na sua equipe para desenvolver um produto que já está em andamento.
+
+Os sites do [Bistrô Ancestral](https://github.com/mariathdev/BistroAncestral) e da [FAZ Environmental](https://github.com/mariathdev/FazEnvironmental) mostram um pouco desse trabalho. No primeiro, o caminho vai do cardápio à reserva. No segundo, da escolha de um treinamento ao pedido de proposta.
 
 ## Projetos
 
@@ -23,6 +25,8 @@ Gosto de tirar tarefas repetitivas da fila de TI. Fiz o [Waguri Access](https://
 | :--- | :--- |
 | [![Painel do aluno com o ponto de retomada da aula e o progresso dos cursos](docs/images/lms.webp)](https://github.com/mariathdev/WaguriLMS#interface-tour) | [![Portal de TI com o estado dos sistemas e os avisos da equipe](docs/images/portal.webp)](https://github.com/mariathdev/WaguriPortal#interface-tour) |
 | O aluno retoma a aula de onde parou. O instrutor acompanha o progresso da turma. | A equipe vê quais sistemas estão em manutenção e onde pedir ajuda. |
+
+Na Waguri, também gosto de simplificar a rotina da TI. Com o [Access](https://github.com/mariathdev/WaguriAccess), cada pessoa troca a própria senha da rede. Com o [Signature](https://github.com/mariathdev/WaguriSignature), quem entra na equipe cria a assinatura de e-mail em poucos cliques.
 
 Um projeto que vale abrir pelo código é o [Waguri Tools](https://github.com/mariathdev/WaguriTools). A conversão de PNG para SVG roda em Rust e WebAssembly, dentro de um Web Worker. A imagem fica no navegador e a interface continua respondendo durante a conversão.
 
@@ -42,3 +46,13 @@ Um projeto que vale abrir pelo código é o [Waguri Tools](https://github.com/ma
 - [Bot](https://github.com/mariathdev/WaguriBot) organiza a ordem dos turnos, rola os dados e cuida da música nas sessões de RPG pelo Discord.
 
 </details>
+
+## Contato
+
+**Tem um projeto em mente ou uma vaga na sua equipe?**<br>
+Me conte um pouco sobre o que você quer construir e como posso ajudar.<br>
+[contato@mariath.dev](mailto:contato@mariath.dev)
+
+**Quer levar a Waguri para a sua empresa?**<br>
+Conte pra gente qual tarefa mais toma tempo da sua equipe. Vamos conversar sobre como a Waguri pode ajudar.<br>
+[contato@waguri.dev](mailto:contato@waguri.dev)
