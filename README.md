@@ -9,15 +9,36 @@
 <p align="center">
   <a href="https://waguri.dev/">waguri.dev</a> ·
   <a href="#projetos">Projetos</a> ·
+  <a href="#demonstrações">Demonstrações</a> ·
   <a href="#ferramentas">Ferramentas</a> ·
   <a href="#contato">Contato</a>
 </p>
 
 Sou o Matheus, desenvolvedor full stack e fundador da [Waguri](https://waguri.dev/).
 
+Hoje, meu foco é criar agentes de IA que trabalham juntos no desenvolvimento de software. Gosto especialmente da parte em que um agente precisa mostrar ao outro, com um teste que dá para repetir, onde o código falhou.
+
 Também trabalho como freelancer. Crio **sites corporativos** e **sistemas sob medida**. Posso cuidar do projeto inteiro, do desenho das primeiras telas à publicação, ou entrar na sua equipe para desenvolver um produto que já está em andamento.
 
 ## Projetos
+
+| [Waguri Agents](https://github.com/mariathdev/WaguriAgents) | [Waguri Tools](https://github.com/mariathdev/WaguriTools) |
+| :--- | :--- |
+| [![QA identifica uma cobrança incorreta de frete](docs/images/agents.png)](https://mariathdev.github.io/WaguriAgents/) | [![Comparação da imagem original com o SVG gerado](docs/images/tools.png)](https://github.com/mariathdev/WaguriTools#how-it-works) |
+| Frete grátis a partir de R$ 200. E se a compra der exatamente R$ 200? [Veja o QA devolver a falha ao DEV](https://mariathdev.github.io/WaguriAgents/) e o teste passar na segunda rodada. | O navegador converte PNG e JPEG em SVG sem enviar sua imagem para um servidor. [Um Web Worker](https://github.com/mariathdev/WaguriTools/blob/main/apps/modules/svg-converter/web/src/modules/svg/workers/trace.worker.ts) executa o [código em Rust](https://github.com/mariathdev/WaguriTools/blob/main/apps/modules/svg-converter/vtracer-src/waguri-vtracer/src/lib.rs) via WebAssembly. |
+
+### Por dentro do código
+
+| Projeto | O que vale explorar |
+| :--- | :--- |
+| [Waguri LMS](https://github.com/mariathdev/WaguriLMS) | Como separar empresas, turmas e permissões na mesma plataforma de ensino. |
+| [Waguri Tools](https://github.com/mariathdev/WaguriTools#how-it-works) | Como manter a interface responsiva durante a vetorização de uma imagem. |
+| [Waguri Access](https://github.com/mariathdev/WaguriAccess) | Como permitir que cada pessoa troque a própria senha no Active Directory. |
+| [Waguri Portal](https://github.com/mariathdev/WaguriPortal) | Como reunir avisos, sistemas e pedidos de suporte em um portal de TI. |
+| [HCLEAN](https://github.com/mariathdev/HcleanOil#backend) | Como transformar os itens de uma cotação em uma proposta comercial em PDF. |
+| [Waguri Inventory](https://github.com/mariathdev/WaguriInventory) | Como consultar o estoque do Bling durante um atendimento, com OAuth e testes de API. |
+
+## Demonstrações
 
 | [Waguri CRM](https://mariathdev.github.io/WaguriCRM/) | [Waguri Studio](https://mariathdev.github.io/WaguriStudio/) |
 | :--- | :--- |
@@ -44,21 +65,18 @@ Na [Lanchas Coral](https://mariathdev.github.io/LanchasCoral-Portfolio/), o desa
 | [![Painel do aluno com o ponto de retomada da aula e o progresso dos cursos](docs/images/lms.webp)](https://github.com/mariathdev/WaguriLMS#interface-tour) | [![Portal de TI com o estado dos sistemas e os avisos da equipe](docs/images/portal.webp)](https://github.com/mariathdev/WaguriPortal#interface-tour) |
 | O aluno retoma a aula de onde parou. O instrutor acompanha o progresso da turma. | A equipe vê quais sistemas estão em manutenção e onde pedir ajuda. |
 
-Na Waguri, também gosto de simplificar a rotina da TI. Com o [Access](https://github.com/mariathdev/WaguriAccess), cada pessoa troca a própria senha da rede. Com o [Signature](https://github.com/mariathdev/WaguriSignature), quem entra na equipe cria a assinatura de e-mail em poucos cliques.
-
-Um projeto que vale abrir pelo código é o [Waguri Tools](https://github.com/mariathdev/WaguriTools). A conversão de PNG para SVG roda em Rust e WebAssembly, dentro de um Web Worker. A imagem fica no navegador e a interface continua respondendo durante a conversão.
-
 ## Ferramentas
 
+- **Agentes de IA** · Orquestração de DEV e QA, saídas estruturadas e testes de regressão.
 - **Interfaces** · TypeScript, React, Next.js e CSS.
-- **APIs e dados** · Node.js, Bun, Python, FastAPI e PostgreSQL.
+- **APIs e dados** · C#, .NET, Node.js, Bun, Python, FastAPI e PostgreSQL.
 - **Integrações** · Active Directory, OAuth 2.0, webhooks e APIs REST.
-- **Testes e operação** · Playwright, Docker, Linux e GitHub Actions.
+- **Testes e operação** · AWS, Azure, Docker, Linux, GitHub Actions e Playwright.
 
 <details>
 <summary>Mais projetos da Waguri</summary>
 
-- [Inventory](https://github.com/mariathdev/WaguriInventory) consulta o estoque do Bling durante uma conversa com o cliente.
+- [Signature](https://github.com/mariathdev/WaguriSignature) cria assinaturas de e-mail para a equipe.
 - [Proposals](https://github.com/mariathdev/WaguriProposals) gera uma proposta em Word e uma prévia em HTML a partir dos mesmos dados.
 - [WeHandle](https://github.com/mariathdev/WaguriWeHandle) mostra como reconstruir um histórico de acesso a partir de eventos simulados.
 - [Bot](https://github.com/mariathdev/WaguriBot) organiza a ordem dos turnos, rola os dados e cuida da música nas sessões de RPG pelo Discord.
