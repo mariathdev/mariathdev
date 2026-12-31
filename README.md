@@ -35,7 +35,7 @@ Também trabalho como freelancer. Crio **sites corporativos** e **sistemas sob m
 | [Waguri Tools](https://github.com/mariathdev/WaguriTools#how-it-works) | Como manter a interface responsiva durante a vetorização de uma imagem. |
 | [Waguri Access](https://github.com/mariathdev/WaguriAccess) | Como permitir que cada pessoa troque a própria senha no Active Directory. |
 | [Waguri Portal](https://github.com/mariathdev/WaguriPortal) | Como reunir avisos, sistemas e pedidos de suporte em um portal de TI. |
-| [HCLEAN](https://github.com/mariathdev/HcleanOil#backend) | Como transformar os itens de uma cotação em uma proposta comercial em PDF. |
+| [HCLEAN](https://github.com/mariathdev/HClean-Portfolio#da-cotação-ao-pdf) | Como transformar os itens de uma cotação em uma proposta comercial em PDF. |
 | [Waguri Inventory](https://github.com/mariathdev/WaguriInventory) | Como consultar o estoque do Bling durante um atendimento, com OAuth e testes de API. |
 
 ## Demonstrações
@@ -47,16 +47,26 @@ Também trabalho como freelancer. Crio **sites corporativos** e **sistemas sob m
 
 As duas demos abrem sem cadastro, com dados fictícios. Recarregue a página para começar de novo.
 
-### Sites que desenvolvi
+### HCLEAN · Do catálogo à proposta comercial
+
+Para a HCLEAN, desenvolvi o site e a geração de propostas em PDF. Um detalhe importante foi tratar os produtos sem preço definido. Quando um pedido inclui um item sob medida, a equipe precisa revisá-lo antes de fechar o valor.
+
+| [Explorar o catálogo](https://mariathdev.github.io/HClean-Portfolio/) | [Simular uma proposta](https://mariathdev.github.io/HClean-Portfolio/proposta.html) |
+| :--- | :--- |
+| [![Página inicial da HCLEAN](docs/images/hclean.webp)](https://mariathdev.github.io/HClean-Portfolio/) | [![Proposta com itens e valores de demonstração](docs/images/proposta.png)](https://mariathdev.github.io/HClean-Portfolio/proposta.html) |
+
+[Ver o código do simulador](https://github.com/mariathdev/HClean-Portfolio) · O exemplo usa produtos e preços fictícios.
+
+### Outros sites que desenvolvi
 
 [![Página inicial do catálogo da Lanchas Coral](docs/images/coral.webp)](https://mariathdev.github.io/LanchasCoral-Portfolio/)
 
 Na [Lanchas Coral](https://mariathdev.github.io/LanchasCoral-Portfolio/), o desafio era facilitar a escolha entre lanchas de tamanho parecido. Coloquei as fichas lado a lado, inclusive no celular. [Ver o projeto no GitHub](https://github.com/mariathdev/LanchasCoral-Portfolio)
 
-- [HCLEAN](https://mariathdev.github.io/HClean-Portfolio/) · O equipamento escolhido no catálogo já entra no pedido de cotação.
+- [O Mariath Quiro](https://mariathdev.github.io/OMariathQuiro-Portfolio/) · Da escolha do tratamento ao agendamento da consulta.
 - [Follow Leadz](https://mariathdev.github.io/FollowLeadz-Portfolio/) · Da apresentação dos serviços ao agendamento de uma consultoria.
 - [Bistrô Ancestral](https://github.com/mariathdev/BistroAncestral) · Do cardápio à reserva de uma mesa.
-- [FAZ Environmental](https://github.com/mariathdev/FazEnvironmental) · Da escolha do treinamento ao pedido de proposta.
+- [FAZ Environmental](https://mariathdev.github.io/FazEnvironmental-Portfolio/) · Da escolha do treinamento ao pedido de proposta.
 
 ### Produtos da Waguri
 
