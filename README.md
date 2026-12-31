@@ -17,9 +17,27 @@ Sou o Matheus, desenvolvedor full stack e fundador da [Waguri](https://waguri.de
 
 Também trabalho como freelancer. Crio **sites corporativos** e **sistemas sob medida**. Posso cuidar do projeto inteiro, do desenho das primeiras telas à publicação, ou entrar na sua equipe para desenvolver um produto que já está em andamento.
 
-Os sites do [Bistrô Ancestral](https://github.com/mariathdev/BistroAncestral) e da [FAZ Environmental](https://github.com/mariathdev/FazEnvironmental) mostram um pouco desse trabalho. No primeiro, o caminho vai do cardápio à reserva. No segundo, da escolha de um treinamento ao pedido de proposta.
-
 ## Projetos
+
+| [Waguri CRM](https://mariathdev.github.io/WaguriCRM/) | [Waguri Studio](https://mariathdev.github.io/WaguriStudio/) |
+| :--- | :--- |
+| [![Funil de vendas com oportunidades por etapa](docs/images/crm.png)](https://mariathdev.github.io/WaguriCRM/) | [![Fila de conteúdo com formatos e datas de publicação](docs/images/studio.png)](https://mariathdev.github.io/WaguriStudio/) |
+| Mova uma proposta e veja o valor de cada etapa mudar. [Código da demo](https://github.com/mariathdev/WaguriCRM) | Revise um post e escolha o dia de publicação no calendário. [Código da demo](https://github.com/mariathdev/WaguriStudio) |
+
+As duas demos abrem sem cadastro, com dados fictícios. Recarregue a página para começar de novo.
+
+### Sites que desenvolvi
+
+[![Página inicial do catálogo da Lanchas Coral](docs/images/coral.webp)](https://mariathdev.github.io/LanchasCoral-Portfolio/)
+
+Na [Lanchas Coral](https://mariathdev.github.io/LanchasCoral-Portfolio/), o desafio era facilitar a escolha entre lanchas de tamanho parecido. Coloquei as fichas lado a lado, inclusive no celular. [Ver o projeto no GitHub](https://github.com/mariathdev/LanchasCoral-Portfolio)
+
+- [HCLEAN](https://mariathdev.github.io/HClean-Portfolio/) · O equipamento escolhido no catálogo já entra no pedido de cotação.
+- [Follow Leadz](https://mariathdev.github.io/FollowLeadz-Portfolio/) · Da apresentação dos serviços ao agendamento de uma consultoria.
+- [Bistrô Ancestral](https://github.com/mariathdev/BistroAncestral) · Do cardápio à reserva de uma mesa.
+- [FAZ Environmental](https://github.com/mariathdev/FazEnvironmental) · Da escolha do treinamento ao pedido de proposta.
+
+### Produtos da Waguri
 
 | [Waguri LMS](https://github.com/mariathdev/WaguriLMS) | [Waguri Portal](https://github.com/mariathdev/WaguriPortal) |
 | :--- | :--- |
