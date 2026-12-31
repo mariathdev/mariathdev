@@ -49,10 +49,14 @@ Um projeto que vale abrir pelo código é o [Waguri Tools](https://github.com/ma
 
 ## Contato
 
-**Tem um projeto em mente ou uma vaga na sua equipe?**<br>
-Me conte um pouco sobre o que você quer construir e como posso ajudar.<br>
-[contato@mariath.dev](mailto:contato@mariath.dev)
+### Matheus Mariath
 
-**Quer levar a Waguri para a sua empresa?**<br>
-Conte pra gente qual tarefa mais toma tempo da sua equipe. Vamos conversar sobre como a Waguri pode ajudar.<br>
-[contato@waguri.dev](mailto:contato@waguri.dev)
+Tem um projeto em mente ou uma vaga na sua equipe? Me conte o que você quer construir e como posso ajudar.
+
+[Instagram](https://www.instagram.com/mariathdev/) · [LinkedIn](https://www.linkedin.com/in/mariathdev/) · [contato@mariath.dev](mailto:contato@mariath.dev)
+
+### Waguri
+
+Quer levar a Waguri para a sua empresa? Conte pra gente qual tarefa mais toma tempo da sua equipe.
+
+[Instagram](https://instagram.com/waguri.dev) · [LinkedIn](https://www.linkedin.com/company/waguri-dev/) · [contato@waguri.dev](mailto:contato@waguri.dev)
