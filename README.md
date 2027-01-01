@@ -1,6 +1,6 @@
 <p align="center"><img src="docs/images/banner.svg" width="100%" alt="Matheus Mariath"></p>
 
-<p align="center"><strong>Desenvolvedor full stack · Founder <a href="https://github.com/waguridev">@waguridev</a></strong></p>
+<p align="center"><strong>Desenvolvedor full stack · Fundador da <a href="https://waguri.dev/">Waguri</a></strong></p>
 
 Na Waguri, desenvolvo agentes de IA que escrevem e testam software. Quando o QA encontra um erro, quero que o DEV consiga reproduzi-lo com um único teste. [Veja um exemplo com uma compra de R$ 200](https://mariathdev.github.io/WaguriAgents/).
 
