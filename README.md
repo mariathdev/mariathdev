@@ -24,8 +24,8 @@ Também trabalho como freelancer. Crio **sites corporativos** e **sistemas sob m
 
 | [Waguri Agents](https://github.com/mariathdev/WaguriAgents) | [Waguri Tools](https://github.com/mariathdev/WaguriTools) |
 | :--- | :--- |
-| [![QA identifica uma cobrança incorreta de frete](docs/images/agents.png)](https://mariathdev.github.io/WaguriAgents/) | [![Comparação da imagem original com o SVG gerado](docs/images/tools.png)](https://github.com/mariathdev/WaguriTools#how-it-works) |
-| Frete grátis a partir de R$ 200. E se a compra der exatamente R$ 200? [Veja o QA devolver a falha ao DEV](https://mariathdev.github.io/WaguriAgents/) e o teste passar na segunda rodada. | O navegador converte PNG e JPEG em SVG sem enviar sua imagem para um servidor. [Um Web Worker](https://github.com/mariathdev/WaguriTools/blob/main/apps/modules/svg-converter/web/src/modules/svg/workers/trace.worker.ts) executa o [código em Rust](https://github.com/mariathdev/WaguriTools/blob/main/apps/modules/svg-converter/vtracer-src/waguri-vtracer/src/lib.rs) via WebAssembly. |
+| [![QA identifica uma cobrança incorreta de frete](docs/images/agents.png)](https://mariathdev.github.io/WaguriAgents/) | [![Comparação da imagem original com o SVG gerado](docs/images/tools.png)](https://tools.waguri.dev/) |
+| Frete grátis a partir de R$ 200. E se a compra der exatamente R$ 200? [Veja o QA devolver a falha ao DEV](https://mariathdev.github.io/WaguriAgents/) e o teste passar na segunda rodada. | [Abra o Tools](https://tools.waguri.dev/) para vetorizar imagens, juntar PDFs ou extrair páginas no navegador. [Um Web Worker](https://github.com/mariathdev/WaguriTools/blob/main/apps/modules/svg-converter/web/src/modules/svg/workers/trace.worker.ts) executa o [código em Rust](https://github.com/mariathdev/WaguriTools/blob/main/apps/modules/svg-converter/vtracer-src/waguri-vtracer/src/lib.rs) via WebAssembly. |
 
 ### Por dentro do código
 
@@ -53,19 +53,28 @@ Para a HCLEAN, desenvolvi o site e a geração de propostas em PDF. Um detalhe i
 
 | [Explorar o catálogo](https://hclean.waguri.dev/) | [Simular uma proposta](https://hclean.waguri.dev/proposta) |
 | :--- | :--- |
-| [![Página inicial da HCLEAN](docs/images/hclean.webp)](https://hclean.waguri.dev/) | [![Proposta com itens e valores de demonstração](docs/images/proposta.png)](https://hclean.waguri.dev/proposta) |
+| [![Página inicial da HCLEAN](docs/images/hclean.jpg)](https://hclean.waguri.dev/) | [![Proposta com itens e valores de demonstração](docs/images/proposta.png)](https://hclean.waguri.dev/proposta) |
 
 [Ver o código do simulador](https://github.com/mariathdev/HClean-Portfolio) · O exemplo usa produtos e preços fictícios.
 
+### Astro Oculta · Duas versões do mesmo projeto
+
+A primeira versão gira em torno de um quiz. Na segunda, abri espaço para explorar os signos, consultar o tarot e salvar favoritos. Dá para alternar entre as duas na barra da demonstração.
+
+| [Versão 1 · Quiz](https://astrooculta.waguri.dev/v1/) | [Versão 2 · Portal](https://astrooculta.waguri.dev/v2/) |
+| :--- | :--- |
+| [![Quiz da Astro Oculta com a gata Moonlit](docs/images/astro-v1.jpg)](https://astrooculta.waguri.dev/v1/) | [![Portal ilustrado da Astro Oculta](docs/images/astro-v2.jpg)](https://astrooculta.waguri.dev/v2/) |
+
+[Site oficial](https://astrooculta.com/) · [Código da primeira versão](https://github.com/mariathdev/AstroOculta)
+
 ### Outros sites que desenvolvi
 
-Escolha um dos tours para ver as telas no computador e no celular. As demonstrações não enviam pedidos nem agendamentos.
+Você pode navegar pelos sites, comparar modelos e testar formulários. Use dados fictícios. Os pedidos e agendamentos ficam só na demonstração.
 
-[![Página inicial do catálogo da Lanchas Coral](docs/images/coral.webp)](https://coral.waguri.dev/)
+[![Página inicial do catálogo da Lanchas Coral](docs/images/coral.jpg)](https://coral.waguri.dev/)
 
 Na [Lanchas Coral](https://coral.waguri.dev/), o desafio era facilitar a escolha entre lanchas de tamanho parecido. Coloquei as fichas lado a lado, inclusive no celular. [Ver o projeto no GitHub](https://github.com/mariathdev/LanchasCoral-Portfolio)
 
-- [O Mariath Quiro](https://quiro.waguri.dev/) · Da escolha do tratamento ao agendamento da consulta.
 - [Follow Leadz](https://followleadz.waguri.dev/) · Da apresentação dos serviços ao agendamento de uma consultoria.
 - [Bistrô Ancestral](https://bistro.waguri.dev/) · Uma visita à cozinha e ao cardápio da casa.
 - [FAZ Environmental](https://faz.waguri.dev/) · Da escolha do treinamento ao pedido de proposta.
